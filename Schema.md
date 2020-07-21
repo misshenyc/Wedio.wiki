@@ -61,7 +61,7 @@ note: bonus
 |created_at| datetime | not null|
 |update_at| datetime | not null|
 
-##Subscriptions
+## Subscriptions
 note: bonus
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
