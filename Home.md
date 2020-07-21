@@ -1,4 +1,4 @@
 Welcome to the Wedio wiki!
 
-* MVP List
+* [MVP List](https://github.com/misshenyc/Wedio/wiki/MVP)
 * Schema
