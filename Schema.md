@@ -51,7 +51,7 @@ note: bonus
 |created_at| datetime | not null|
 |update_at| datetime | not null|
 
-_## Channels_
+## Channels
 note: bonus
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
@@ -61,7 +61,7 @@ note: bonus
 |created_at| datetime | not null|
 |update_at| datetime | not null|
 
-_##Subscriptions_
+##Subscriptions
 note: bonus
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
