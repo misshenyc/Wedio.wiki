@@ -27,8 +27,7 @@
         likerIds: [1,2],
         dislikerIds: [],
         commenterIds: [1,2],
-      },
-      
+      }
     },
     users: {
       1: {
@@ -54,7 +53,7 @@
         likedVideos: [1,2],
         dislikedVideos: [],
         commentedVideos: [1,2],       
-      },
+      }
   },
   ui: {
     loading: true/false
