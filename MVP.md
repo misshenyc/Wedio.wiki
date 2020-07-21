@@ -22,8 +22,8 @@
 
 # 7. Production README (08/07)
 
-*If time allows, work on the bonus MVPs including:
-8. Display number of plays under each video
-9. Display upvotes and downvotes for each comment
-10. Logged in users can subscribe to a channel (assuming one user can only have one channel)
+If time allows, work on the bonus MVPs including:
+* Display number of plays under each video
+* Display upvotes and downvotes for each comment
+* Logged in users can subscribe to a channel (assuming one user can only have one channel)
 
