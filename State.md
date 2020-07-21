@@ -1,3 +1,4 @@
+```json
 {
   entities: {
     videos: {
@@ -64,3 +65,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
