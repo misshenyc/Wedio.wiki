@@ -1,28 +1,24 @@
 Our components are organized as follows:
 
-Root
-App
-NavBar
-(main component goes here)
-Footer
-The following routes, defined in App, will render components between NavBar and Footer.
+ * Root
+ > * App
+ > > * NavBar
+ > > * App (see below)
+ > > * Footer
 
-/
-Splash
-/login
-SessionForm
-/signup
-SessionForm
-/feed
-ChirpIndex
-ChirpIndexItem
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+
+Path: /login
+* sessionForm
+Path: /signup
+* sessionForm
+
+Path: /users/userId
+* UserShow
+* VideoIndex
+
+Path: /videos
+* VideoIndex
+Path: /videos/new
+* VideoForm
+Path: /videos/videoId
+* VideoShow
