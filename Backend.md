@@ -3,23 +3,25 @@
 
 ## API Endpoints
 ### users
-* `GET /api/users` -fetch user info
+* `GET /api/users/:id` -fetch user info
 * `POST /api/users` -sign up
 ### session
 * `POST /api/session` -log in
 * `DELETE /api/session` -log out
-
-_Update video is excluded from scope_
 ### video
-* `GET api/videos` -get all the video fitting criteria (e.g. the video a user own)
+* `GET api/videos` -get all the videos 
 * `GET api/videos/:id` - get specific video
 * `POST api/videos` -create a video
 * `DELETE api/videos/:id` -delete a video
 
-_Dislike is excluded from scope_
+_Update video is excluded from scope_
+
 ### likes
 * `POST api/videos/:video_id/likes` -like a video
 * `DELETE api/videos/:video_id/likes` -undo like a video
+
+_Dislike is excluded from scope_
 ### comments
 * `POST api/videos/comments` -create a comment
 * `DELETE api/videos/comments` -delete a comment
+* `GET api/videos/comments` -fetch comments
