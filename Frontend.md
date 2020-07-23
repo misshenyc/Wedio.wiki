@@ -1,10 +1,10 @@
 Our components are organized as follows:
 
  * Root
-    *App
-        *NavBar
-        *Main (see below)
-        *Footer
+    * App
+        * NavBar
+        * Main (see below)
+        * Footer
 
 Path: /login
 * sessionForm
