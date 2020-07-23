@@ -8,6 +8,7 @@ Our components are organized as follows:
 
 Path: /login
 * sessionForm
+
 Path: /signup
 * sessionForm
 
@@ -17,7 +18,9 @@ Path: /users/userId
 
 Path: /videos
 * VideoIndex
+
 Path: /videos/new
 * VideoForm
+
 Path: /videos/videoId
 * VideoShow
