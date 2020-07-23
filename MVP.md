@@ -7,18 +7,18 @@
 * Users can't use certain features without logging in (upload videos, like or comment)
 
 # 3. Video uploads (07/30-08/03)
-* Logged in users can upload videos
-* Logged in users can view their personal page with many videos
 * All users can view videos
+* Logged in users can upload videos
+* Logged in users can view their personal page with videos belonging to them 
 
-# 4. Likes/Dislikes (08/04)
-* Logged in users can like and dislike videos
+# 4. Likes (08/04)
+* Logged in users can like and undo the like of videos
 
 # 5. Comments (08/05)
 * Logged in users can comment on videos
 
 # 6. Search Videos (08/06)
-* Users can search for other videos based on video's*  title
+* Users can search for other videos based on video's title
 
 # 7. Production README (08/07)
 
