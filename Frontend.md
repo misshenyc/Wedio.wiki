@@ -13,14 +13,14 @@ Path: /signup
 * sessionForm
 
 Path: /users/userId
-* UserShow
-* VideoIndex
+* userShow
+* videoIndex
 
 Path: /videos
-* VideoIndex
+* videoIndex
 
 Path: /videos/new
-* VideoForm
+* videoForm
 
 Path: /videos/videoId
-* VideoShow
+* videoShow
