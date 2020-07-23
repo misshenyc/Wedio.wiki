@@ -16,7 +16,7 @@ Path: /users/userId
 * userShow
 * videoIndex
 
-Path: /videos
+Path: /
 * videoIndex
 
 Path: /videos/new
