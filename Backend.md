@@ -17,7 +17,7 @@ _Update video is excluded from scope_
 * `DELETE api/videos/:id` -delete a video
 
 _Dislike is excluded from scope_
-### likes[^2]
+### likes
 * `POST api/videos/:video_id/likes` -like a video
 * `DELETE api/videos/:video_id/likes` -undo like a video
 ### comments
