@@ -13,6 +13,7 @@
 
 # 4. Likes (08/04)
 * Logged in users can like and undo the like of videos
+_note the dislike will not be included in MVP1_
 
 # 5. Comments (08/05)
 * Logged in users can comment on videos
