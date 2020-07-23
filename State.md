@@ -5,20 +5,20 @@
       1: {
         id: 1,
         title: "doggos",
-        description: "samoye - cuttiest doggo in the entire universe"
+        description: "gimme chimkens now very impawtant"
         creatorId: 1,
         likerIds: [3],
         dislikerIds: [2],
-        commenterIds: [2,3],
+        commenterIds: [2,3]
       },
       2: {
         id: 2,
         title: "kittens",
-        description: "call me my lord humans"
+        description: "call me meow lord humans"
         creatorId: 2,
         likerIds: [3],
         dislikerIds: [1],
-        commenterIds: [1,3],
+        commenterIds: [1,3]
       },
       3: {
         id: 3,
