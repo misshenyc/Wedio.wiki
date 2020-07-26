@@ -29,7 +29,6 @@ user has_one channels:
 | `id` |  integer | not null, primary key |
 | `title` |    string   |   not null |
 | `description` | string |   not null|
-| `play_count` | integer | not null|
 |`creator_id`| integer| not null, indexed, unique|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
@@ -44,6 +43,15 @@ video has_many comments:
 
 video has_many likes:
 * :as => :likable
+
+## `video_plays` 
+| Column name   |      Data type      |  Details |
+|:----------|:-------------|:------|
+| `id` |  integer | not null, primary key |
+| `user_id` |    integer   |   not null, index|
+| `video_id` | integer |   not null, index|
+|`created_at`| datetime | not null|
+|`update_at`| datetime | not null|
 
 ## `comments`
 | Column name   |      Data type      |  Details |
