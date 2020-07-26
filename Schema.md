@@ -10,6 +10,15 @@
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
+user has_many videos:
+* foreign_key: creator_id;
+* table: videos;
+
+user has_many comments:
+* foreign_key: commentor_id;
+* table: comments;
+
+
 ## `videos` 
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
@@ -17,37 +26,52 @@
 | `title` |    string   |   not null |
 | `description` | string |   not null|
 | `play_count` | integer | not null|
-|`creator_id`| integer| not null, indexed, unique, foreign key(refer to users table)|
+|`creator_id`| integer| not null, indexed, unique|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
-## `likes` 
-| Column name   |      Data type      |  Details |
-|:----------|:-------------|:------|
-| `id` |  integer | not null, primary key |
-| `if_like` |    boolean |   not null |
-|`liker_id`| integer| not null, indexed, unique, foreign key|
-|`video_id`| integer| not null, indexed, unique of liker, foreign key(refers to the videos table)|
-|`created_at`| datetime | not null|
-|`update_at`| datetime | not null|
+video belongs_to a creator:
+* foreign_key: creator_id;
+* table: users;
+
+video has_many comments:
+* foreign_key: video_id;
+* table: comments;
+
+video has_many likes:
+* :as => :likable
 
 ## `comments`
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
 | `body`| string |   not null|
-|`commenter_id`| integer| not null, indexed, unique, foreign key(refers to the users table)|
+|`commenter_id`| integer| not null, indexed, unique|
 |`video_id`| integer| not null, indexed, unique, foreign key(refers to the videos table)|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
-## `comment_votes`
-note: bonus
+comment belongs_to a commentor:
+* foreign_key: commentor_id;
+* table: users
+
+comment belongs_to a video:
+* foreign_key: video_id;
+* table: videos
+
+video has_many likes:
+* :as => :likable
+
+
+## `likes`
+ _polymorphic associations_
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
-| `if_upvote` |    boolean |   not null |
-|`commenter_id`| integer| not null, indexed, unique, foreign key(refers to the users table)|
+| `if_like` |  boolean | not null, default: false |
+| `if_dislike` |  boolean | not null, default: false |
+| `likeable_id` | integer |   not null |
+| `likeable_type` | string |   not null |
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
