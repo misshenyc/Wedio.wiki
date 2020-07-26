@@ -18,6 +18,10 @@ user has_many comments:
 * foreign_key: commentor_id;
 * table: comments;
 
+user has_one channels:
+* foreign_key: owner_id;
+* table: channels;
+
 
 ## `videos` 
 | Column name   |      Data type      |  Details |
@@ -81,9 +85,11 @@ note: bonus
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
 | `channel_name` |  string |   not null |
-|`owner_id`| integer| not null, indexed, unique, foreign key(refers to the users table)|
+|`owner_id`| integer| not null, indexed)|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
+
+
 
 ## `subscriptions`
 note: bonus
