@@ -6,21 +6,21 @@ Our components are organized as follows:
         * Main (see below)
         * Footer
 
-Path: /login
+Path: `/login`
 * sessionForm
 
-Path: /signup
+Path: `/signup`
 * sessionForm
 
-Path: /users/userId
+Path: `/users/userId`
 * userShow
 * videoIndex
 
-Path: /
-* videoIndex
+Path: `/`
+* videoIndex [modal] allows user to upload videos;
 
-Path: /videos/new
-* videoForm
-
-Path: /videos/videoId
+Path: `/videos/videoId`
 * videoShow
+
+Path: `/results?search_query=[search_term]`
+* videoSearchResult
