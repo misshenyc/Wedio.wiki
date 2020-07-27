@@ -18,7 +18,11 @@ user has_many comments:
 * foreign_key: commentor_id;
 * table: comments;
 
-user has_one channels:
+user has_many plays:
+* foreign_key: viewer_id;
+* table: users
+
+user has_one channel:
 * foreign_key: owner_id;
 * table: channels;
 
@@ -29,7 +33,7 @@ user has_one channels:
 | `id` |  integer | not null, primary key |
 | `title` |    string   |   not null |
 | `description` | string |   not null|
-|`creator_id`| integer| not null, indexed, unique|
+|`creator_id`| integer| not null, indexed, unique, foreign_key|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
@@ -44,14 +48,26 @@ video has_many comments:
 video has_many likes:
 * :as => :likable
 
+video has_many plays:
+* foreign_key: video_id;
+* table: video_plays;
+
 ## `video_plays` 
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
-| `user_id` |    integer   |   not null, index|
-| `video_id` | integer |   not null, index|
+| `viewer_id` |    integer   |   not null, index, foreign_key|
+| `video_id` | integer |   not null, index, foreign_key|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
+
+video_play belongs to viewer:
+* foreign_key: viewer_id;
+* table: users
+
+video_play belongs to a video:
+* foreign_key: video_id;
+* table: videos
 
 ## `comments`
 | Column name   |      Data type      |  Details |
@@ -59,7 +75,7 @@ video has_many likes:
 | `id` |  integer | not null, primary key |
 | `body`| string |   not null|
 |`commenter_id`| integer| not null, indexed, unique|
-|`video_id`| integer| not null, indexed, unique, foreign key(refers to the videos table)|
+|`video_id`| integer| not null, indexed, unique, foreign key|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
@@ -71,7 +87,7 @@ comment belongs_to a video:
 * foreign_key: video_id;
 * table: videos
 
-video has_many likes:
+comment has_many likes:
 * :as => :likable
 
 
@@ -93,11 +109,17 @@ note: bonus
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
 | `channel_name` |  string |   not null |
-|`owner_id`| integer| not null, indexed)|
+|`owner_id`| integer| not null, indexed, foreign_key|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
+channel has_one: owner
+*foreign_key: owner_id;
+*table: users
 
+channel has_many subscriptions:
+* foreign_key: subscriber_id;
+* table: subscriptions
 
 ## `subscriptions`
 note: bonus
@@ -108,6 +130,14 @@ note: bonus
 |`subscriber_id`| integer| not null, indexed, unique, foreign key(refers to the users table)|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
+
+subscription belongs_to channel;
+* foreign_key: channel_id;
+* table: channels;
+
+subscription belongs_to user;
+* foreign_key: subscriber_id;
+* table: users;
 
 
 
