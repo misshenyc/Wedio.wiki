@@ -2,8 +2,8 @@
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
-| `first_name` |    string   |   not null, indexed, unique |
-| `last_name` |    string   |   not null, indexed, unique |
+| `first_name` |    string   |   not null, indexed |
+| `last_name` |    string   |   not null, indexed|
 | `email` | string |   not null, indexed, unique |
 | `password_digest` | string | not null|
 |`session_token` | string | not null, indexed, unique|
