@@ -7,4 +7,4 @@ We make video together. This site is dedicated to creators and audiences to enjo
 * [Sample State](https://github.com/misshenyc/Wedio/wiki/State)
 * [Front-end Routes](https://github.com/misshenyc/Wedio/wiki/Frontend)
 * [Back-end Routes](https://github.com/misshenyc/Wedio/wiki/Backend)
-* [Live Reference](https://www.youtube.com/)
+* [Check me out here](https://wediobym.herokuapp.com/)
