@@ -12,7 +12,7 @@ Path: `/login`
 Path: `/signup`
 * sessionForm
 
-Path: `/users/userId`
+Path: `/users/video`
 * userShow
 * videoIndex
 
